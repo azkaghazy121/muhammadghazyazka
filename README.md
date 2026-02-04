@@ -3,12 +3,14 @@
 
 ## 👤 About Me
 
-Saya adalah fresh graduate di Information Communication and Technology Asia e University (Malaysia) dengan ketertarikan kuat pada Cybersecurity, khususnya Blue Team & SOC Analyst L1.
-Saya fokus pada monitoring, detection, log analysis, dan incident response dengan pendekatan praktikal berbasis lab dan simulasi serangan nyata.
+I am a fresh graduate of Information Communication and Technology Asia e University (Malaysia) with a strong interest in cybersecurity, specifically Blue Team & SOC Analyst.
+I focus on monitoring, detection, log analysis, and incident response with a practical, lab-based approach and real-world attack simulations.
+
+
 
 ## 🎯 Career Objective
 
-Berkarier sebagai SOC Analyst L1 / Cybersecurity Analyst Junior, berkontribusi dalam deteksi dini ancaman, analisis insiden, serta peningkatan posture keamanan organisasi.
+Career as SOC Analyst/ Cybersecurity Analyst Junior, contributing to early threat detection, incident analysis, and improving the organization's security posture.
 
 ## 🛠 Technical Skills
 
@@ -25,7 +27,6 @@ Berkarier sebagai SOC Analyst L1 / Cybersecurity Analyst Junior, berkontribusi d
 * Wireshark
 * Snort
 * Nmap, Nikto
-* TryHackMe
 * Git & GitHub
 
 ## 📂 Projects
@@ -38,7 +39,7 @@ Berkarier sebagai SOC Analyst L1 / Cybersecurity Analyst Junior, berkontribusi d
 
 ## 📜 Certifications
 
-* Certified Network Defending (CND) by EC- Council (in Progress)
+* Certified Network Defending (CND) by EC- Council
 
 ## 📫 Contact
 
